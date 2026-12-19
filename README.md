@@ -1,8 +1,7 @@
-# Taskly
-## Preview
+# <p align="center">Taskly</p>
 
 <p align="center">
-  <img src="img/header.png" alt="Taskly Dashboard" width="700">
+  <img src="img/logo.png" alt="Taskly Dashboard" width="350">
 </p>
 
 ### Your workspace. Make room for what matters.
