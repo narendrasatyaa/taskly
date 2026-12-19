@@ -1,6 +1,12 @@
 # Taskly
+## Preview
 
-**Your workspace. Make room for what matters.**
+<p align="center">
+  <img src="img/header.png" alt="Taskly Dashboard" width="700">
+</p>
+
+### Your workspace. Make room for what matters.
+----
 
 Taskly is a lightweight, native macOS task manager designed to help you organize everyday tasks, track progress, and stay focused.
 
@@ -8,15 +14,15 @@ Built with SwiftUI, AppKit, and SQLite, Taskly brings a simple productivity expe
 
 ## Features
 
-- **Task Management** — Create, view, update, and delete tasks.
-- **Priority Levels** — Organize tasks by Low, Medium, and High priority.
-- **Due Dates** — Set deadlines to keep track of upcoming tasks.
-- **Progress Tracking** — Monitor task progress from 0% to 100%.
-- **Subtasks** — Break larger tasks into smaller, manageable steps.
-- **Task Filters** — Filter tasks by All, Today, Upcoming, and Done.
-- **Search** — Quickly find tasks by title.
-- **Local Storage** — Store tasks locally using SQLite.
-- **Menu Bar Integration** — Access Taskly directly from the macOS menu bar.
+- **Task Management** - Create, view, update, and delete tasks.
+- **Priority Levels** - Organize tasks by Low, Medium, and High priority.
+- **Due Dates** - Set deadlines to keep track of upcoming tasks.
+- **Progress Tracking** - Monitor task progress from 0% to 100%.
+- **Subtasks** - Break larger tasks into smaller, manageable steps.
+- **Task Filters** - Filter tasks by All, Today, Upcoming, and Done.
+- **Search** - Quickly find tasks by title.
+- **Local Storage** - Store tasks locally using SQLite.
+- **Menu Bar Integration** - Access Taskly directly from the macOS menu bar.
 
 ## Tech Stack
 
@@ -38,7 +44,7 @@ Built with SwiftUI, AppKit, and SQLite, Taskly brings a simple productivity expe
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/taskly.git
+git clone https://github.com/narendrasatyaa/taskly.git
 cd taskly
 ```
 
@@ -84,7 +90,7 @@ Taskly is currently under development. New features, improvements, and refinemen
 
 ## Author
 
-Developed by **Naren**.
+Developed by **narenlabs**.
 
 ---
 
